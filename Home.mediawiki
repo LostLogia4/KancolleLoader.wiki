@@ -1,0 +1,36 @@
+Welcome to the KancolleLoader wiki!
+The KancolleLoader is a 
+
+===[https://github.com/LostLogia4/KancolleLoader/archive/master.zip Download]===
+
+This wiki is intended for intermediate users who have some knowledge in programming to understand the working of the program, as well as how to test and maintain the codes.
+
+Of course, newbies might need to learn some basics in programming at least to be able to comprehend this wiki, but then again, we're all beginners at least some point in our life.
+
+* How to use (detailed version)
+* The loading mechanism
+* Choose what to load (Manual)
+* How to update shipgraph
+* How to update interface versions
+
+'''Requirements'''
+* '''Browser''': The same browser that you play Kancolle on, '''with caching enabled'''.
+* '''Bandwidth''': Stable Internet connection with at least 256kbps. Unnecessary for players with sustained bandwidth of 2Mbps or more.
+* '''OS''': Any OS that has a browser you can play Kancolle on.
+* '''Device''': Will work on computers and mobiles (technically).
+** However, usage on non Windows Phone mobile browsers are ''strongly'' discouraged.
+
+==FAQ==
+====Will I get banned from using this?====
+Now ''that'' is a very good question, due to the fact that this app works by generating the links that might be used by the game, then appending it as embedded links to artificially create the requests to the Kancolle server. This would effectively strains the game server as you'll be taking a portion of the server's bandwidth. Forturnately, the Kancolle server imposes a connection limit on their side, effectively preventing this app from potentially exhausting the connection pool, thus averting one of biggest problem this app could potentially cause.
+
+That being said, the devs has been expecting the bandwidth surges that comes whenever the players cleared their cache after every maintenance, so the proper usage of this app are generally safe. Furthermore, the browser would use the cached files for subsequent requests should this app be used on the same server in later runs.
+
+====What constitutes as safe usage you mentioned earlier?====
+Basically it entails the following conditions:
+* The KancolleLoader is of the latest version (usually updated within a few hours post-maintenance).
+* The correct server is selected (the same server your Kancolle account is on)
+* The browser has sufficiently large browser cache.
+* The app is allowed to load with little to no interruption.
+* Kancolle is currently not in play, or at least in ''fully'' idle stage.
+* Disable any extensions that might cause the browser to handle more connection requests at a time.
