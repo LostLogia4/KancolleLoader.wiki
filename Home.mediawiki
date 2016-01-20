@@ -31,7 +31,7 @@ That being said, the devs has been expecting the bandwidth surges that comes whe
 Basically it entails the following conditions:
 * The KancolleLoader is of the latest version (usually updated within a few hours post-maintenance).
 * The correct server is selected (the same server your Kancolle account is on)
-* The browser has sufficiently large browser cache.
+* The browser has sufficiently large browser cache allocated. (at least 500MB-1000MB)
 * The app is allowed to load with little to no interruption.
 * Kancolle is currently not in play, or at least in ''fully'' idle stage.
 * Disable any extensions that might cause the browser to handle more connection requests at a time.
