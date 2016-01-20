@@ -1,7 +1,8 @@
 Welcome to the KancolleLoader wiki!
-The KancolleLoader is a 
 
-===[https://github.com/LostLogia4/KancolleLoader/archive/master.zip Download]===
+The KancolleLoader is a scripted HTML file for prefetching the Kancolle game assets for subsequent usage by the game itself, allowing the players to display the game assets without long loading times or invisible kanmusus (caused by kanmusu CGs taking too long to load).
+
+[https://github.com/LostLogia4/KancolleLoader/archive/master.zip Download the application here]
 
 This wiki is intended for intermediate users who have some knowledge in programming to understand the working of the program, as well as how to test and maintain the codes.
 
