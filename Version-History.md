@@ -1,0 +1,22 @@
+## Version 1.1 beta
+* Implementation of interface.js with internal local variable
+* Implemented expiry date detection mechanism.
+  * Based on estimated maintenance schedule, NOT always accurate
+* Renamed blacklist.js to maintenance.js to accommodate expiry date variable.
+* Renamed raw.js to shipgraph.js
+* Removed swf files from furniture.js
+* Updated readme.txt
+* Added kcsload.js as experimental library
+
+## Version 1.0 release
+* Each loading codes are now divided into their own functions.
+* loadshipcg() function now uses img instead of embed tag to bypass flash rendering.
+* Registered a blacklist filter for loadshipcg() function.
+* Implemented a bypass filter for damecon.
+* Fixed useitem link generator.
+
+## Version 1.0 alpha
+* Implementation of server link generator. (grats [Dragonjet](https://github.com/dragonjet))
+
+## Version 0.01
+* Implementation of static BGM links
