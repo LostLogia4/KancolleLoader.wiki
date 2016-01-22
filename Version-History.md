@@ -8,7 +8,7 @@
 * Updated readme.txt
 * Added kcsload.js as experimental library
 
-## Version 1.0 release
+## Version 1.0 Release
 * Each loading codes are now divided into their own functions.
 * loadshipcg() function now uses img instead of embed tag to bypass flash rendering.
 * Registered a blacklist filter for loadshipcg() function.
