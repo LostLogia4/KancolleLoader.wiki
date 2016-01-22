@@ -16,7 +16,7 @@
 * Fixed useitem link generator.
 
 ## Version 1.0 alpha
-* Implementation of server link generator. (grats [Dragonjet](https://github.com/dragonjet))
+* Implementation of dynamic link generation. (grats [Dragonjet](https://github.com/dragonjet))
 
 ## Version 0.01
 * Implementation of static BGM links
