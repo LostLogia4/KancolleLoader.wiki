@@ -1,0 +1,6 @@
+==About the Shipgraph==
+The information that is used by the KancolleLoader to load the character CG is encoded as a JSON array in [https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js shipgraph.js]. As each update on Kancolle server generally alters the shipgraph, either by incremental version parameter (in case of seasonal CGs or voice lines) or addition of new shipgirls (usually during the seasonal events). In rare cases some of the existing shipgirl CGs would be renamed post-maintenance, causing the KancolleLoader to produce invalid CG links based onoutdated shipgraph.
+
+In either case, the shipgraph has to be updated after every updates to ensure that the generated CG link would be of the latest version and thus be utilized by the game itself.
+
+The ranking rewards updates for this requirement, as the ranking updates generally only introduces a new equipment. As the new equipment are introduced incrementally, the CurrentMaxEquip variable in item.js should be incremented by one for each new equipment introduced.
