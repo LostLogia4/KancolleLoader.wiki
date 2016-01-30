@@ -1,5 +1,5 @@
 # About the Shipgraph
-The information that is used by the KancolleLoader to load the character CG is encoded as a JSON array in [https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js shipgraph.js]. As each update on Kancolle server generally alters the shipgraph, either by incremental version parameter (in case of seasonal CGs or voice lines) or addition of new shipgirls (usually during the seasonal events). In rare cases some of the existing shipgirl CGs would be renamed post-maintenance, causing the KancolleLoader to produce invalid CG links based onoutdated shipgraph.
+The information that is used by the KancolleLoader to load the character CG is encoded as a JSON array in [shipgraph.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js). As each update on Kancolle server generally alters the shipgraph, either by incremental version parameter (in case of seasonal CGs or voice lines) or addition of new shipgirls (usually during the seasonal events). In rare cases some of the existing shipgirl CGs would be renamed post-maintenance, causing the KancolleLoader to produce invalid CG links based onoutdated shipgraph.
 
 In either case, the shipgraph has to be updated after every updates to ensure that the generated CG link would be of the latest version and thus be utilized by the game itself.
 
@@ -33,7 +33,7 @@ Recommended Applications
 9. Select the entire JSON array. This step requires knowledge where the JSON array starts and ends.
 
 ## Update shipgraph.js
-1. Go to shipgraph.js.
+1. Go to [shipgraph.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js).
 2. Click on the pencil button.
 3. Select the entire JSON array in shipgraph variable and overwrite it.
 4. Click "Commit Changes" button.
@@ -48,7 +48,7 @@ Now that the shipgraph has been updated, the expiry date needed to be changed to
 The expiry date mechanism is implemented in KancolleLoader in order to prevent outdated shipgraph from being automatically loaded. Currently, it works by separating the interface and shipcg loading mechanics into a manual loading, but the upcoming categorized loading would implement it as pre-disabled checkbox options, with a bypass checkbox to re-enable it.
 
 ## Update maintenance.js
-1. Go to maintenance.js.
+1. Go to [maintenance.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/maintenance.js).
 <br>2. Click on the pencil button.
 <br>3. Edit the expiryDate variable to the estimated next maintenance date (usually 2 weeks after current maintenance)
 
