@@ -1,3 +1,9 @@
+## Version 1.12 beta
+* Implementation of loading completed message.
+* Implementation of title voice line loading (including NPC Akashi and Ooyodo's lines).
+* Fixed the loadshipcg to properly reference api_version array.
+* loadshipcg now omit version params at version 1.
+
 ## Version 1.1 beta
 * Implementation of interface.js with internal local variable
 * Implemented expiry date detection mechanism.
