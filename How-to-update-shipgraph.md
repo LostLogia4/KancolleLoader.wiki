@@ -33,10 +33,11 @@ Recommended Applications
 9. Select the entire JSON array. This step requires knowledge where the JSON array starts and ends.
 
 ## Update shipgraph.js
-1. Go to [shipgraph.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js).
-2. Click on the pencil button.
-3. Select the entire JSON array in shipgraph variable and overwrite it.
-4. Click "Commit Changes" button.
+1. Create a new fork/branch of KancolleLoader. If you're already downloaded it, navigate to the local directory.
+2. Go to [shipgraph.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/shipgraph.js).
+3. Click on the pencil button. (or open it with source code editor for local data)
+4. Select the entire JSON array in shipgraph variable and overwrite it.
+5. Click "Commit Changes" button.
 
 Note:
 * Make sure the first line is `var shipgraph = [{` while the last line is `}];` and no duplicate brackets.
@@ -49,8 +50,8 @@ The expiry date mechanism is implemented in KancolleLoader in order to prevent o
 
 ## Update maintenance.js
 1. Go to [maintenance.js](https://github.com/LostLogia4/KancolleLoader/blob/interface/data/maintenance.js).
-<br>2. Click on the pencil button.
-<br>3. Edit the expiryDate variable to the estimated next maintenance date (usually 2 weeks after current maintenance)
+2. Click on the pencil button. (or open it with source code editor for local data)
+3. Edit the expiryDate variable to the estimated next maintenance date (usually 2 weeks after current maintenance)
 
 Note : 
 * Preferred date format in KancolleLoader is `dd MM YYYY 11:00 GMT+0900`
