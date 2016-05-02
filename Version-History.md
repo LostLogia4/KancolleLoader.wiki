@@ -1,3 +1,10 @@
+## Version 1.15 beta
+* Implementation of arrayed armament ID.
+* Implementation of furniture graph.
+
+## Version 1.15 beta
+* Implementation of shipgraph minifier
+
 ## Version 1.12 beta
 * Implementation of loading completed message.
 * Implementation of title voice line loading (including NPC Akashi and Ooyodo's lines).
