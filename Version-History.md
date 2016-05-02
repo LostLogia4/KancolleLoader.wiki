@@ -1,8 +1,8 @@
-## Version 1.15 beta
-* Implementation of arrayed armament ID.
+## Version 1.16 beta
 * Implementation of furniture graph.
 
 ## Version 1.15 beta
+* Implementation of arrayed armament ID.
 * Implementation of shipgraph minifier
 
 ## Version 1.12 beta
